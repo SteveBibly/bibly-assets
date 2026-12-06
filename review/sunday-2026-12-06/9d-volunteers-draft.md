@@ -33,7 +33,7 @@ CP5 Luk Keng and CP6 Bride's Pool, Saturday morning
 CP6 Shatin Pass, Sunday afternoon
 Course crew: marking, forerunning and sweeping
 
-Every volunteer gets a crew T-shirt, a confirmation email and calendar invite, and a WhatsApp group for their checkpoint. Come on your own, with friends, or bring your club, company or school to take a whole checkpoint.
+Every volunteer gets a crew T-shirt, a confirmation email and calendar invite, and a WhatsApp group for their checkpoint before race day. Come on your own, with friends, or bring your club, company or school to take a whole checkpoint.
 
 Sign up: link in bio.
 
@@ -48,7 +48,7 @@ CP5 鹿頸、CP6 新娘潭，星期六早上
 CP6 沙田坳，星期日下午
 賽道組：插旗、先頭跑、收隊
 
-每位義工都會收到義工 T 恤、確認電郵同日曆邀請，仲會加入所屬檢查站嘅 WhatsApp 群組。一個人、同朋友，或者成個團隊包一個檢查站都得。
+每位義工都會收到義工 T 恤、確認電郵同日曆邀請，賽前仲會加入所屬檢查站嘅 WhatsApp 群組。一個人、同朋友，或者成個團隊包一個檢查站都得。
 
 報名：連結喺 bio。
 
@@ -69,7 +69,7 @@ No place counts or percentages quoted.
 ## RaceBase Sender email
 Subject A: Volunteer sign-ups are open for The 9 Dragons 2027
 Subject B: The night shift on the ridgeline needs you
-Preview: Overnight 50 Miles checkpoints and course crew need you most. T-shirt, calendar invite and a WhatsApp group for every checkpoint.
+Preview: Overnight 50 Miles checkpoints and course crew need you most. T-shirt, calendar invite and a checkpoint WhatsApp group before race day.
 From: RaceBase Sender list (consent-based). Unsubscribe uses {{ unsubscribe_link }}. Do not send until Steven approves.
 Links: utm_source=racebase&utm_medium=email&utm_campaign=9d_volunteers_2027 (hero, cta_top, cta_bottom).
 Images load from www.the9dragons.asia (logo + road_avenue.jpg), both return 200.
